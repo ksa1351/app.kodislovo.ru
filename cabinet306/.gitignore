@@ -1,0 +1,10 @@
+.wrangler/
+node_modules/
+wrangler.json*
+*.local
+.secret*
+.env*
+.dev.vars*
+*.html
+*.pdf
+*.zip
